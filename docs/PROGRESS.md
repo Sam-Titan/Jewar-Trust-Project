@@ -11,18 +11,16 @@ _Update at the end of every session. Newest log entry on top._
 | 2 — Hero                 | ✅ Done        |
 | 3 — Scroll story         | ✅ Done        |
 | 4 — Product card         | ✅ Done (waiting for Sam's check) |
-| 5 — Polish & demo-ready  | 🟡 In progress (one open item: Lighthouse performance) |
+| 5 — Polish & demo-ready  | ✅ Done (Sam signed off; Lighthouse performance still below target, see Open questions) |
 
-**Current phase:** 5 (code done except the performance score; deploy is Sam's)
+**Current phase:** 5 done. All phases complete.
 **Repo:** `Jewar-Trust-Project`
-**Live URL:** not deployed (deploy happens in Phase 5; D-026)
+**Live URL:** https://sam-titan.github.io/Jewar-Trust-Project/ (deployed by Sam)
 
 ## Next steps
 
-1. Sam: decide on the Lighthouse performance score (see Open questions) .
-2. Sam: check on a real phone and laptop (fps, drag feel, toast).
-3. Sam: commit, push, set Pages source to "GitHub Actions", run `deploy.yml`, open the live URL.
-4. ~~Fill in the live URL in `index.html`~~ Done: `og:url` and `og:image` use the full URL.
+1. Re-measure performance on the live URL with PageSpeed Insights (real device); decide whether to accept, lower the bar, or cut 3D start-up cost.
+2. Replace placeholders when the client confirms them (see below).
 
 ## Open questions (for Sam / client)
 
@@ -50,6 +48,10 @@ _Update at the end of every session. Newest log entry on top._
 - **Before the meeting:** open the live URL on the demo laptop and a phone once, to warm the cache.
 
 ## Session log
+
+### 2026-12-02 — Phase 5 sign-off
+
+- CI green after pushing (smoke test fixed in `da8fb18`: it checks the dialog's closed state, because software GL on the runner starves the close animation). Sam marked Phase 5 done. The Lighthouse performance gap (0.66–0.68 vs 0.80, local software GL) is still open.
 
 ### 2026-11-14 — Phase 5 (Claude Code)
 
